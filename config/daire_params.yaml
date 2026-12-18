@@ -1,0 +1,14 @@
+# Bonus: daire_param parametreleri YAML'den okunur.
+# Anahtar, dugumun tam yoludur: /<namespace>/<node_name>
+#
+# acisal_hiz launch argumaniyla (hiz1/hiz2) ezilir; lineer_hiz buradan gelir.
+
+/kt1/daire_param:
+  ros__parameters:
+    lineer_hiz: 2.0
+    acisal_hiz: 1.0
+
+/kt2/daire_param:
+  ros__parameters:
+    lineer_hiz: 2.0
+    acisal_hiz: 2.0
